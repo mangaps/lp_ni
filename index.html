@@ -1,1016 +1,172 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="robots" content="index, follow" />
-<meta name="google-site-verification" content="Ljy4x_4I9Hjo2PzQvGXBYuD5k9q6QhCgZnaADiQw7Ko" />
-<link rel="canonical" href="https://narrativasocial.com/" />
-<link rel="alternate" hreflang="pt-BR" href="https://narrativasocial.com/" />
-<link rel="alternate" hreflang="en" href="https://narrativasocial.com/index-en.html" />
-<link rel="alternate" hreflang="x-default" href="https://narrativasocial.com/" />
-<title>Narrativa Social — Analytics e inteligência aplicados à comunicação</title>
-<meta name="description" content="A Narrativa Social transforma conhecimento de comunicação em serviços de inteligência e produtos de analytics. Dados, método e tecnologia aplicados a análise, mensuração e decisão." />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Narrativa Social — Analytics e inteligência aplicados à comunicação" />
-<meta property="og:description" content="A Narrativa Social transforma conhecimento de comunicação em serviços de inteligência e produtos de analytics. Dados, método e tecnologia aplicados a análise, mensuração e decisão." />
-<meta property="og:url" content="https://narrativasocial.com/" />
-<meta property="og:site_name" content="Narrativa Social" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Narrativa Social — Analytics e inteligência aplicados à comunicação" />
-<meta name="twitter:description" content="Transformamos conhecimento de comunicação em serviços de inteligência e produtos de analytics." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  :root {
-    --bg:           #0B0D10;
-    --bg-card:      #13161C;
-    --bg-subtle:    #1A1E26;
-    --text:         #EDE8DC;
-    --text-muted:   #7A7670;
-    --text-dim:     #4A4844;
-    --accent:       #C8892A;
-    --accent-light: #E09B30;
-    --teal:         #1B9068;
-    --teal-light:   #22B07E;
-    --border:       rgba(237,232,220,0.08);
-    --border-med:   rgba(237,232,220,0.14);
-    --serif: 'Playfair Display', Georgia, serif;
-    --sans:  'Outfit', system-ui, sans-serif;
-  }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--sans);
-    font-size: 16px;
-    line-height: 1.7;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  a { color: inherit; text-decoration: none; }
-
-  /* ── NAV ───────────────────────────────────────────── */
-  nav {
-    position: sticky; top: 0; z-index: 100;
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 1.25rem 2.5rem;
-    background: rgba(11,13,16,0.92);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--border);
-  }
-  .nav-logo {
-    font-family: var(--serif);
-    font-size: 1.1rem;
-    font-weight: 500;
-    letter-spacing: 0.01em;
-  }
-  .nav-logo span { color: var(--accent); }
-  .nav-links {
-    display: flex; align-items: center; gap: 2rem;
-    font-size: 0.875rem; font-weight: 400;
-    color: var(--text-muted);
-  }
-  .nav-links a:hover { color: var(--text); transition: color 0.2s; }
-  .btn-nav {
-    background: transparent;
-    border: 1px solid var(--border-med);
-    color: var(--text);
-    padding: 0.45rem 1.1rem;
-    border-radius: 4px;
-    font-family: var(--sans);
-    font-size: 0.85rem;
-    cursor: pointer;
-    transition: border-color 0.2s, background 0.2s;
-  }
-  .btn-nav:hover { border-color: var(--accent); background: rgba(200,137,42,0.06); }
-
-  /* ── HERO ──────────────────────────────────────────── */
-  .hero {
-    min-height: 90vh;
-    display: flex; flex-direction: column; justify-content: center;
-    padding: 6rem 2.5rem 5rem;
-    max-width: 860px; margin: 0 auto;
-    position: relative;
-  }
-  .hero::before {
-    content: '';
-    position: absolute; top: -40px; right: -200px;
-    width: 500px; height: 500px;
-    background: radial-gradient(circle, rgba(200,137,42,0.06) 0%, transparent 70%);
-    pointer-events: none;
-  }
-  .hero-eyebrow {
-    font-size: 0.8rem; font-weight: 500;
-    letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--accent); margin-bottom: 1.5rem;
-    display: flex; align-items: center; gap: 0.75rem;
-  }
-  .hero-eyebrow::before {
-    content: '';
-    display: block; width: 28px; height: 1px;
-    background: var(--accent);
-  }
-  .hero h1 {
-    font-family: var(--serif);
-    font-size: clamp(2.4rem, 5vw, 3.8rem);
-    font-weight: 400;
-    line-height: 1.15;
-    letter-spacing: -0.01em;
-    margin-bottom: 1.75rem;
-    max-width: 680px;
-  }
-  .hero h1 em {
-    font-style: italic;
-    color: var(--accent);
-  }
-  .hero-sub {
-    font-size: 1.05rem;
-    color: var(--text-muted);
-    max-width: 520px;
-    margin-bottom: 1rem;
-    line-height: 1.75;
-    font-weight: 300;
-  }
-  .hero-sub:last-of-type {
-    margin-bottom: 3rem;
-  }
-
-  /* ── EMAIL CAPTURE ─────────────────────────────────── */
-  .capture-block {
-    background: var(--bg-card);
-    border: 1px solid var(--border-med);
-    border-radius: 8px;
-    padding: 2rem 2.25rem;
-    max-width: 520px;
-  }
-  .capture-block p {
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    margin-bottom: 1rem;
-    line-height: 1.5;
-  }
-  .capture-block strong { color: var(--text); font-weight: 500; }
-  .capture-form {
-    display: flex; gap: 0.75rem;
-    margin-bottom: 0.875rem;
-  }
-  .capture-form input[type=email] {
-    flex: 1;
-    background: var(--bg-subtle);
-    border: 1px solid var(--border-med);
-    border-radius: 4px;
-    color: var(--text);
-    font-family: var(--sans);
-    font-size: 0.9rem;
-    padding: 0.7rem 1rem;
-    outline: none;
-    transition: border-color 0.2s;
-  }
-  .capture-form input[type=email]::placeholder { color: var(--text-dim); }
-  .capture-form input[type=email]:focus { border-color: var(--accent); }
-  .btn-primary {
-    background: var(--accent);
-    color: #fff;
-    border: none;
-    border-radius: 4px;
-    font-family: var(--sans);
-    font-size: 0.875rem;
-    font-weight: 500;
-    padding: 0.7rem 1.4rem;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: background 0.2s;
-  }
-  .btn-primary:hover { background: var(--accent-light); }
-  .capture-meta {
-    font-size: 0.78rem;
-    color: var(--text-dim);
-    display: flex; align-items: center; gap: 1.25rem;
-  }
-  .capture-meta span::before {
-    content: '·';
-    margin-right: 1.25rem;
-  }
-  .capture-meta span:first-child::before { content: ''; margin: 0; }
-
-  .tagline-quote {
-    background: var(--bg-card);
-    border-left: 4px solid var(--accent);
-    padding: 2rem;
-    margin: 2rem 0;
-    font-size: 1.05rem;
-    font-style: italic;
-    color: var(--text);
-    line-height: 1.8;
-  }
-
-  /* ── DIVIDER ───────────────────────────────────────── */
-  .divider {
-    border: none;
-    border-top: 1px solid var(--border);
-    margin: 0 2.5rem;
-  }
-
-  /* ── SECTION BASE ──────────────────────────────────── */
-  section { padding: 5rem 2.5rem; max-width: 860px; margin: 0 auto; }
-  .section-label {
-    font-size: 0.75rem; font-weight: 500;
-    letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--text-muted); margin-bottom: 2.5rem;
-    display: flex; align-items: center; gap: 0.75rem;
-  }
-  .section-label::before {
-    content: ''; display: block;
-    width: 20px; height: 1px; background: var(--text-muted);
-  }
-  h2.display {
-    font-family: var(--serif);
-    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
-    font-weight: 400;
-    line-height: 1.2;
-    margin-bottom: 1.25rem;
-  }
-  h2.display em { font-style: italic; color: var(--accent); }
-
-  /* ── ABOUT / WHAT WE DO ────────────────────────────── */
-  .about-text {
-    font-size: 1.1rem;
-    color: var(--text-muted);
-    max-width: 580px;
-    line-height: 1.8;
-    font-weight: 300;
-    margin-bottom: 2rem;
-  }
-  .about-text strong { color: var(--text); font-weight: 500; }
-  .tagline-quote {
-    font-family: var(--serif);
-    font-size: 1.25rem;
-    font-style: italic;
-    color: var(--text);
-    border-left: 2px solid var(--accent);
-    padding-left: 1.25rem;
-    margin-top: 2rem;
-    max-width: 500px;
-    line-height: 1.5;
-  }
-
-  /* ── SERVICES GRID ─────────────────────────────────── */
-  .services-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    margin-top: 3rem;
-  }
-  .service-card {
-    background: var(--bg-card);
-    padding: 2rem;
-    transition: background 0.2s;
-  }
-  .service-card:hover { background: var(--bg-subtle); }
-  .service-card:nth-child(1),
-  .service-card:nth-child(2) { border-bottom: 1px solid var(--border); }
-  .service-icon {
-    font-size: 1.4rem; margin-bottom: 0.75rem;
-  }
-  .service-card h3 {
-    font-family: var(--serif);
-    font-size: 1.05rem; font-weight: 500;
-    margin-bottom: 0.5rem;
-  }
-  .service-card p {
-    font-size: 0.875rem;
-    color: var(--text-muted);
-    line-height: 1.65;
-    font-weight: 300;
-  }
-
-  /* ── FOR WHOM ──────────────────────────────────────── */
-  .icp-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-    margin-top: 3rem;
-  }
-  .icp-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 2rem;
-    position: relative;
-    overflow: hidden;
-  }
-  .icp-card::after {
-    content: '';
-    position: absolute; bottom: 0; left: 0; right: 0;
-    height: 2px;
-    background: var(--accent);
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.3s;
-  }
-  .icp-card:hover::after { transform: scaleX(1); }
-  .icp-card:first-child::after { background: var(--teal); }
-  .icp-tag {
-    font-size: 0.72rem; font-weight: 500;
-    letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 1rem;
-  }
-  .icp-card:first-child .icp-tag { color: var(--teal-light); }
-  .icp-card h3 {
-    font-family: var(--serif);
-    font-size: 1.15rem; font-weight: 500;
-    margin-bottom: 0.75rem;
-  }
-  .icp-card p {
-    font-size: 0.875rem;
-    color: var(--text-muted);
-    line-height: 1.65;
-    font-weight: 300;
-    margin-bottom: 1.5rem;
-  }
-  .icp-cta {
-    font-size: 0.83rem; font-weight: 500;
-    color: var(--accent);
-    display: flex; align-items: center; gap: 0.4rem;
-  }
-  .icp-card:first-child .icp-cta { color: var(--teal-light); }
-  .icp-cta::after { content: '→'; }
-
-  /* ── LOGOS / PROOF ─────────────────────────────────── */
-  .proof-section {
-    border-top: 1px solid var(--border);
-    padding: 4rem 2.5rem;
-    max-width: 860px; margin: 0 auto;
-    text-align: center;
-  }
-  .proof-label {
-    font-size: 0.75rem; font-weight: 500;
-    letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--text-dim); margin-bottom: 2rem;
-  }
-  .logos-row {
-    display: flex; flex-wrap: wrap;
-    align-items: center; justify-content: center;
-    gap: 2rem 3rem;
-    filter: saturate(0) opacity(0.35);
-  }
-  .logo-item {
-    font-family: var(--sans);
-    font-size: 0.8rem; font-weight: 500;
-    letter-spacing: 0.06em; text-transform: uppercase;
-    color: var(--text);
-  }
-
-  /* ── ABOUT HENRIQUE ────────────────────────────────── */
-  .about-founder {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 2.5rem;
-    align-items: center;
-  }
-  .founder-avatar {
-    width: 160px; height: 160px;
-    border-radius: 100%;
-    background: var(--bg-subtle);
-    border: 0px solid var(--border-med);
-    overflow: hidden;
-    flex-shrink: 0;
-  }
-  .founder-avatar img { width: 100%; height: 100%; object-fit: cover; }
-  .founder-avatar-placeholder {
-    width: 100%; height: 100%;
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--serif);
-    font-size: 1.5rem; color: var(--text-muted);
-  }
-  .founder-name {
-    font-family: var(--serif);
-    font-size: 1.15rem; font-weight: 500;
-    margin-bottom: 0.25rem;
-  }
-  .founder-title {
-    font-size: 0.83rem;
-    color: var(--accent);
-    margin-bottom: 1rem;
-  }
-  .founder-bio {
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    line-height: 1.7;
-    font-weight: 300;
-    max-width: 520px;
-  }
-
-  /* ── BLOG ──────────────────────────────────────────── */
-  .blog-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-    margin-top: 3rem;
-  }
-  .article-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 1.5rem;
-    display: flex; flex-direction: column;
-    transition: border-color 0.2s, background 0.2s;
-    cursor: pointer;
-  }
-  .article-card:hover {
-    border-color: var(--border-med);
-    background: var(--bg-subtle);
-  }
-  .article-type {
-    font-size: 0.7rem; font-weight: 500;
-    letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--text-dim); margin-bottom: 0.75rem;
-  }
-  .article-card.is-case .article-type { color: var(--accent); }
-  .article-card h3 {
-    font-family: var(--serif);
-    font-size: 1rem; font-weight: 500;
-    line-height: 1.4;
-    margin-bottom: 0.75rem;
-    flex: 1;
-  }
-  .article-card p {
-    font-size: 0.82rem;
-    color: var(--text-muted);
-    line-height: 1.6;
-    font-weight: 300;
-    margin-bottom: 1.25rem;
-  }
-  .article-meta {
-    font-size: 0.75rem;
-    color: var(--text-dim);
-    display: flex; align-items: center; justify-content: space-between;
-  }
-  .read-link {
-    font-size: 0.8rem; font-weight: 500;
-    color: var(--accent);
-    display: flex; align-items: center; gap: 0.3rem;
-  }
-  .read-link::after { content: '→'; }
-
-  /* ── FOOTER CAPTURE ────────────────────────────────── */
-  .footer-capture {
-    border-top: 1px solid var(--border);
-    padding: 5rem 2.5rem;
-    text-align: center;
-    max-width: 860px; margin: 0 auto;
-  }
-  .footer-capture h2 {
-    font-family: var(--serif);
-    font-size: clamp(1.6rem, 3vw, 2.2rem);
-    font-weight: 400;
-    line-height: 1.25;
-    margin-bottom: 0.75rem;
-  }
-  .footer-capture h2 em { font-style: italic; color: var(--accent); }
-  .footer-capture p {
-    color: var(--text-muted);
-    font-weight: 300;
-    max-width: 420px;
-    margin: 0 auto 2rem;
-    font-size: 0.95rem;
-  }
-  .footer-form {
-    display: flex; justify-content: center; gap: 0.75rem;
-    max-width: 420px; margin: 0 auto 0.875rem;
-  }
-  .footer-form input[type=email] {
-    flex: 1;
-    background: var(--bg-card);
-    border: 1px solid var(--border-med);
-    border-radius: 4px;
-    color: var(--text);
-    font-family: var(--sans);
-    font-size: 0.9rem;
-    padding: 0.7rem 1rem;
-    outline: none;
-    transition: border-color 0.2s;
-  }
-  .footer-form input[type=email]::placeholder { color: var(--text-dim); }
-  .footer-form input[type=email]:focus { border-color: var(--accent); }
-  .footer-meta-center {
-    font-size: 0.78rem; color: var(--text-dim); text-align: center;
-  }
-
-  /* ── FOOTER ────────────────────────────────────────── */
-  footer {
-    border-top: 1px solid var(--border);
-    padding: 2.5rem;
-    display: flex; align-items: center; justify-content: space-between;
-    max-width: 860px; margin: 0 auto;
-  }
-  .footer-logo {
-    font-family: var(--serif);
-    font-size: 0.95rem; font-weight: 500;
-  }
-  .footer-logo span { color: var(--accent); }
-  .footer-links {
-    display: flex; gap: 2rem;
-    font-size: 0.8rem; color: var(--text-dim);
-  }
-  .footer-links a:hover { color: var(--text-muted); }
-  .footer-copy {
-    font-size: 0.78rem; color: var(--text-dim);
-  }
-
-  /* ── TAGARELO BANNER ───────────────────────────────── */
-  .tagarelo-banner {
-    background: linear-gradient(135deg, #0D1A16 0%, #0F1810 100%);
-    border: 1px solid rgba(27,144,104,0.3);
-    border-radius: 8px;
-    padding: 2.25rem 2.25rem;
-    margin-top: 3rem;
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 2rem;
-    position: relative;
-    overflow: hidden;
-  }
-  .tagarelo-banner::before {
-    content: '';
-    position: absolute; top: 0; left: 0; right: 0;
-    height: 2px;
-    background: linear-gradient(90deg, transparent, var(--teal), transparent);
-  }
-  .tagarelo-banner-text { flex: 1; }
-  .tagarelo-banner-text .banner-eyebrow {
-    font-size: 0.7rem; font-weight: 500;
-    letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--teal-light); margin-bottom: 0.4rem;
-  }
-  .tagarelo-banner-text h3 {
-    font-family: var(--serif);
-    font-size: 1.1rem; font-weight: 500; margin-bottom: 0.4rem;
-  }
-  .tagarelo-banner-text p {
-    font-size: 0.85rem; color: var(--text-muted);
-    font-weight: 300; line-height: 1.5;
-  }
-  .banner-cta-block {
-    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
-    flex-shrink: 0;
-  }
-  .banner-cta-sub {
-    font-size: 0.72rem; color: var(--text);
-    text-align: center; font-weight: 300;
-  }
-  .btn-teal-filled {
-    background: var(--teal);
-    border: 1px solid var(--teal);
-    color: #fff;
-    font-family: var(--sans);
-    font-size: 0.9rem; font-weight: 500;
-    padding: 0.8rem 1.75rem;
-    border-radius: 4px;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: background 0.2s, border-color 0.2s;
-    letter-spacing: 0.01em;
-  }
-  .btn-teal-filled:hover { background: var(--teal-light); border-color: var(--teal-light); }
-  .btn-teal {
-    background: transparent;
-    border: 1px solid var(--teal);
-    color: var(--teal-light);
-    font-family: var(--sans);
-    font-size: 0.85rem; font-weight: 500;
-    padding: 0.65rem 1.25rem;
-    border-radius: 4px;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: background 0.2s;
-  }
-  .btn-teal:hover { background: rgba(27,144,104,0.1); }
-
-  /* ── HERO BUTTONS ──────────────────────────────────── */
-  .hero-buttons {
-    display: flex; gap: 1rem;
-    margin-bottom: 3rem;
-    max-width: 520px;
-    flex-wrap: wrap;
-  }
-  .btn-hero {
-    background: var(--accent);
-    color: #fff;
-    border: none;
-    padding: 0.8rem 1.75rem;
-    font-size: 0.9rem;
-    font-weight: 500;
-    border-radius: 4px;
-    font-family: var(--sans);
-    cursor: pointer;
-    text-decoration: none;
-    display: inline-block;
-    white-space: nowrap;
-    transition: background 0.2s;
-  }
-  .btn-hero:hover { background: var(--accent-light); }
-  .btn-hero-secondary {
-    background: transparent;
-    color: var(--text);
-    border: 1px solid var(--border-med);
-    padding: 0.8rem 1.75rem;
-    font-size: 0.9rem;
-    font-weight: 500;
-    border-radius: 4px;
-    font-family: var(--sans);
-    cursor: pointer;
-    transition: border-color 0.2s, background 0.2s;
-  }
-  .btn-hero-secondary:hover { border-color: var(--accent); background: rgba(200,137,42,0.06); }
-
-  /* ── SERVICES-PRODUCTS GRID ────────────────────────── */
-  .services-products-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-    margin-top: 3rem;
-  }
-  .services-products-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 2rem;
-  }
-  .services-products-card h3 {
-    font-family: var(--serif);
-    font-size: 1.15rem;
-    font-weight: 500;
-    margin-bottom: 0.75rem;
-  }
-  .services-products-card p {
-    font-size: 0.95rem;
-    color: var(--text-muted);
-    line-height: 1.7;
-    font-weight: 300;
-  }
-
-  /* ── INTELLIGENCE SERVICES GRID ────────────────────── */
-  .intelligence-services-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 1.5rem;
-    margin-top: 3rem;
-  }
-  .intelligence-service-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 2rem;
-  }
-  .intelligence-service-card h3 {
-    font-family: var(--serif);
-    font-size: 1.05rem;
-    font-weight: 500;
-    margin-bottom: 0.75rem;
-  }
-  .intelligence-service-card p {
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    line-height: 1.7;
-    font-weight: 300;
-  }
-
-  /* ── CONTEXTS GRID ──────────────────────────────────── */
-  .contexts-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 1.5rem;
-    margin-top: 3rem;
-  }
-  .context-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 2rem;
-  }
-  .context-card h3 {
-    font-family: var(--serif);
-    font-size: 1.05rem;
-    font-weight: 500;
-    margin-bottom: 0.75rem;
-  }
-  .context-card p {
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    line-height: 1.7;
-    font-weight: 300;
-  }
-
-  /* ── RESPONSIVE ────────────────────────────────────── */
-  @media (max-width: 680px) {
-    nav { padding: 1rem 1.25rem; }
-    .nav-links { display: none; }
-    .hero { padding: 4rem 1.25rem 3rem; }
-    .hero-buttons { flex-direction: column; }
-    .btn-hero, .btn-hero-secondary { width: 100%; }
-    section { padding: 3.5rem 1.25rem; }
-    .capture-form { flex-direction: column; }
-    .services-grid { grid-template-columns: 1fr; }
-    .services-products-grid { grid-template-columns: 1fr; }
-    .intelligence-services-grid { grid-template-columns: 1fr; }
-    .contexts-grid { grid-template-columns: 1fr; }
-    .icp-grid { grid-template-columns: 1fr; }
-    .blog-grid { grid-template-columns: 1fr; }
-    .about-founder { grid-template-columns: 1fr; }
-    .footer-form { flex-direction: column; max-width: 100%; }
-    footer { flex-direction: column; gap: 1rem; text-align: center; }
-    .footer-links { flex-wrap: wrap; justify-content: center; }
-    .tagarelo-banner { flex-direction: column; }
-    .banner-cta-block { width: 100%; }
-    .btn-teal { width: 100%; }
-    .btn-teal-filled { width: 100%; }
-    .proof-section { padding: 3rem 1.25rem; }
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="Ljy4x_4I9Hjo2PzQvGXBYuD5k9q6QhCgZnaADiQw7Ko">
+  <meta name="description" content="Consultoria de analytics e inteligência para agências de comunicação. Método, mensuração e análise de reputação com conhecimento da operação de relações públicas.">
+  <meta name="theme-color" content="#16483f">
+  <link rel="canonical" href="https://narrativasocial.com/">
+  <link rel="alternate" hreflang="pt-BR" href="https://narrativasocial.com/">
+  <link rel="alternate" hreflang="en" href="https://narrativasocial.com/index-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://narrativasocial.com/">
+  <title>Narrativa Social — Analytics para agências de comunicação</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Narrativa Social — Analytics para agências de comunicação">
+  <meta property="og:description" content="Consultoria de analytics e inteligência para agências de comunicação. Método, mensuração e análise de reputação com conhecimento da operação de relações públicas.">
+  <meta property="og:url" content="https://narrativasocial.com/">
+  <meta property="og:site_name" content="Narrativa Social">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Narrativa Social — Analytics para agências de comunicação">
+  <meta name="twitter:description" content="Consultoria de analytics e inteligência para agências de comunicação. Método, mensuração e análise de reputação.">
+  <style>
+    :root{--pine:#16483f;--deep:#123b35;--pine2:#286d5f;--jade:#34a68c;--coral:#ee8c66;--ink:#17221f;--muted:#4d625a;--paper:#f9f7f3;--warm:#f1f0eb;--line:#cfd9d3;--white:#ffffff;--radius:18px;--shadow:0 18px 65px rgba(22,72,63,.08)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}button,a{touch-action:manipulation}a:focus-visible,summary:focus-visible{outline:3px solid #f18450;outline-offset:4px}
+    .container{width:min(1200px,calc(100% - 96px));margin:0 auto}
+    .nav{height:93px;display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative;z-index:2}
+    .wordmark{display:flex;gap:14px;align-items:stretch;text-decoration:none;font-size:18px;line-height:1.04;font-weight:800;letter-spacing:.125em}
+    .wordmark .mark{width:6px;background:var(--jade);border-radius:2px}
+    .nav-links{display:flex;align-items:center;gap:32px;font-size:13px;font-weight:700;color:#31463f}
+    .nav-links a{text-decoration:none}.nav-links a:hover{color:var(--pine2)}
+    .nav-cta{border:1px solid var(--deep);padding:13px 17px;border-radius:50px;white-space:nowrap}
+    .nav-cta:hover{background:var(--pine);color:#fff!important}
+    .mobile-menu{display:none}
+    .hero-wrapper{overflow:hidden;position:relative}
+    .hero{padding:68px 0 75px;display:grid;grid-template-columns: minmax(0, .89fr) minmax(0,1.11fr);gap:72px;align-items:center;position:relative}
+    .hero::before{content:"";position:absolute;left:-155px;top:45px;background:var(--pine);height:255px;width:97px;transform:rotate(23deg);border-radius:0 0 60px 0;opacity:.98}
+    .hero::after{content:"";position:absolute;left:-210px;bottom:-195px;background:var(--coral);height:280px;width:280px;border-radius:50%}
+    .eyebrow{font-size:11px;letter-spacing:.21em;text-transform:uppercase;font-weight:800;color:var(--pine2);margin:0 0 22px}
+    h1,h2,h3,p{margin-top:0}h1{font-size:clamp(46px,5.5vw,83px);line-height:.99;letter-spacing:-.065em;font-weight:800;margin:0 0 25px;max-width:585px}
+    .hero-subhead{font-size:19px;line-height:1.48;color:#344740;max-width:480px;margin-bottom:32px}
+    .hero-lower{display:flex;gap:13px;align-items:center;flex-wrap:wrap}.button{display:inline-flex;gap:12px;align-items:center;justify-content:center;text-decoration:none;border-radius:9px;padding:15px 20px;font-size:14px;font-weight:750;transition:.18s ease;cursor:pointer;border:1px solid transparent}
+    .button.primary{color:#fff;background:var(--pine)}.button.primary:hover{background:#226353;transform:translateY(-1px)}.button.secondary{color:var(--pine);border-color:#b7c8bd;background:transparent}.button.secondary:hover{background:#e9f0e8}
+    .hero-note{margin:23px 0 0;color:var(--muted);font-size:12px;line-height:1.55;max-width:430px}
+    .right-panel{background:linear-gradient(130deg,#f1f2eb,#f6f5f0);border-radius:20px;border:1px solid #e2e6de;padding:29px;box-shadow:var(--shadow);position:relative}
+    .panel-kicker{display:flex;align-items:center;gap:16px;margin-bottom:19px}.panel-kicker > :first-child{font-size:12px;font-weight:800;color:var(--pine);white-space:nowrap;margin:0}.rule{height:1px;background:#b5c3ba;flex:1}
+    .cap-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.cap{min-height:140px;background:rgba(255,255,255,.76);border-radius:12px;padding:23px 19px 17px 21px;position:relative;box-shadow:0 4px 14px rgba(23,55,45,.02)}
+    .cap::before{content:"";position:absolute;top:24px;left:10px;width:4px;height:29px;border-radius:8px;background:var(--jade)}.cap h3{font-size:15px;margin:0 0 9px;letter-spacing:-.02em}.cap p{font-size:12.5px;line-height:1.44;color:#3a4b45;margin:0}
+    .visual-label{font-weight:750;color:var(--pine);font-size:12px;margin:23px 0 10px}.mini-flow{display:grid;grid-template-columns:1fr 20px 1fr 20px 1fr;align-items:center;gap:7px}.mini-flow .flow-node{border:1px solid #d0d9d1;border-radius:8px;padding:12px 5px;text-align:center;font-size:12px;font-weight:700;color:var(--deep);background:#fdfdfa}.mini-flow .arrow{font-size:20px;color:#4b8678;text-align:center}.micro-copy{margin:12px 0 0;font-size:11px;line-height:1.5;color:#66786f}
+    .benefit-bar{margin:12px 0 0;border-top:1px solid #ccd8d0;border-bottom:1px solid #ccd8d0;display:grid;grid-template-columns: 1.1fr 1.9fr;min-height:133px}
+    .benefit-pitch{background:var(--deep);color:#fff;border-radius:0 18px 18px 0;padding:32px 30px 31px 0;position:relative;font-size:19px;font-weight:730;line-height:1.34}
+    .benefit-pitch::before{content:"";position:absolute;z-index:-1;left:-100vw;top:0;bottom:0;right:100%;background:var(--deep)}
+    .benefits{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;padding:10px 0 10px 30px}.benefits span{border-left:1px solid #c8d0c7;padding:9px 20px;font-size:13px;line-height:1.4;font-weight:750}.benefits span:first-child{border:0}
+    main section{scroll-margin-top:34px}.section{padding:100px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:33px}.section-head h2{font-size:clamp(32px,3.8vw,52px);line-height:1.07;letter-spacing:-.052em;max-width:660px;margin:0}.section-head p{max-width:360px;color:#53675e;font-size:15px;line-height:1.55;margin-bottom:4px}
+    .services{background:#f3f4ee}.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.offer{background:#fff;padding:32px 28px 30px;border-radius:14px;border:1px solid #e0e9e2;min-height:270px;display:flex;flex-direction:column}.offer .num{font-size:13px;font-weight:800;color:var(--pine2);margin-bottom:38px}.offer h3{font-size:23px;line-height:1.18;letter-spacing:-.025em;margin:0 0 16px}.offer p{font-size:14px;line-height:1.58;color:#485c52;margin-bottom:0}.offer .offer-bottom{margin-top:auto;padding-top:24px;border-top:1px solid #e7ece7;font-size:12px;font-weight:700;color:var(--pine2)}
+    .method-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:start}.method-layout h2{font-size:clamp(34px,3.8vw,50px);line-height:1.07;letter-spacing:-.05em}.method-layout .method-intro{font-size:16px;color:#465b50;line-height:1.65}
+    .steps{border-top:1px solid #bed0c4}.step{display:grid;grid-template-columns:35px 1fr;gap:17px;padding:23px 0;border-bottom:1px solid #cddbd1}.step .snum{font-size:12px;font-weight:800;color:#327765}.step h3{font-size:18px;margin:0 0 5px}.step p{font-size:14px;line-height:1.53;color:#556960;margin:0}
+    .founder{background:var(--deep);color:#fff;position:relative;overflow:hidden}.founder::before{content:"";position:absolute;right:-110px;top:-150px;width:350px;height:350px;border:1px solid rgba(255,255,255,.18);border-radius:50%;box-shadow:0 0 0 65px rgba(255,255,255,.025),0 0 0 140px rgba(255,255,255,.02)}.founder-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:85px;align-items:center;padding:84px 0}.founder h2{font-size:clamp(35px,4vw,52px);letter-spacing:-.04em;line-height:1.08;margin:0 0 22px}.founder p{font-size:16px;line-height:1.65;color:#d7e4da;max-width:600px}.founder .small{font-size:13px;color:#bed3c8}.founder .founder-card{background:rgba(255,255,255,.08);padding:30px;border:1px solid rgba(255,255,255,.16);border-radius:18px}.founder-card .initial{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#4b8072;color:#fff;font-size:23px;font-weight:700;margin-bottom:23px}.founder-card h3{margin:0 0 6px}.founder-card p{font-size:13px;margin:0 0 20px}.founder-card a{color:#fff;font-size:13px;text-decoration-thickness:1px;text-underline-offset:4px}
+    .product-section{background:#f7f7f2}.product-card{border:1px solid #d5dfd6;background:#fff;display:grid;grid-template-columns:.9fr 1.1fr;border-radius:18px;overflow:hidden}.product-card .p-name{padding:50px 45px;background:#edf3ec}.product-card .p-name span{display:block;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#456a58;font-weight:800;margin-bottom:20px}.product-card .p-name h2{font-size:46px;letter-spacing:-.055em;margin:0 0 12px}.product-card .p-name p{font-size:14px;line-height:1.55;color:#4d695b;max-width:410px}.product-card .p-text{padding:55px}.product-card h3{font-size:24px;letter-spacing:-.025em;line-height:1.22}.product-card .p-text p{font-size:15px;color:#53665b;line-height:1.65}.text-link{color:var(--pine);font-weight:800;text-decoration:none;border-bottom:1px solid var(--pine);font-size:14px;padding-bottom:4px}.text-link:hover{color:#277660}
+    .contact{background:var(--paper);padding:102px 0 100px}.contact-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:80px;align-items:center}.contact h2{font-size:clamp(38px,4.5vw,62px);line-height:1.04;letter-spacing:-.055em;margin:0 0 17px}.contact p{color:#52655b;line-height:1.55;max-width:530px;font-size:16px}.contact .mail-panel{border:1px solid #d4e0d4;border-radius:17px;background:#fff;padding:32px}.mail-panel .label{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#66776c;font-weight:800;margin:0 0 8px}.mail-panel a{font-size:clamp(17px,2vw,23px);word-break:break-word;font-weight:800;letter-spacing:-.03em;text-decoration:none;color:var(--pine)}.mail-panel p{font-size:12px;margin:15px 0 0}
+    footer{border-top:1px solid #d7ded6;padding:25px 0;color:#5a7064;font-size:12px}footer .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:15px}footer a{text-decoration:none;color:var(--pine);font-weight:700}
+    @media(max-width:1050px){.container{width:min(100% - 52px,1200px)}.hero{gap:34px}.right-panel{padding:23px}.cap{padding:20px 14px 16px 18px;min-height:155px}.cap h3{font-size:14px}.nav-links{gap:17px}.nav{height:82px}.benefits{padding-left:14px}.benefits span{padding:9px 10px}}
+    @media(max-width:760px){.container{width:calc(100% - 34px)}.nav{height:73px}.nav-links{display:none}.mobile-menu{display:block;position:relative}.mobile-menu summary{cursor:pointer;list-style:none;border:1px solid #b5c5ba;border-radius:8px;padding:10px 13px;font-size:13px;font-weight:800}.mobile-menu summary::-webkit-details-marker{display:none}.mobile-menu[open] .dropdown{position:absolute;right:0;top:44px;min-width:190px;background:#fff;border:1px solid #d8e1d8;border-radius:10px;box-shadow:var(--shadow);display:flex;flex-direction:column;padding:11px;gap:0}.mobile-menu .dropdown a{padding:12px 9px;text-decoration:none;font-size:13px;font-weight:700}.hero{grid-template-columns:1fr;padding:35px 0 46px;gap:35px}.hero::before{left:-80px;top:-19px;transform:rotate(28deg);width:55px;height:140px}.hero::after{width:150px;height:150px;left:-102px;bottom:120px}.eyebrow{font-size:10px;margin-bottom:18px}.hero h1{font-size:clamp(45px,11.2vw,70px);max-width:580px}.hero-subhead{font-size:17px;margin-bottom:24px}.right-panel{padding:19px}.cap-grid{gap:9px}.cap{min-height:128px;padding:17px 10px 15px 18px}.cap::before{top:19px;left:8px;height:24px;width:3px}.cap h3{font-size:13px}.cap p{font-size:11.5px}.benefit-bar{grid-template-columns:1fr}.benefit-pitch{padding:24px 24px 24px 0;font-size:17px}.benefits{padding:15px 0}.benefits span{font-size:12px;padding:10px}.section{padding:70px 0}.section-head{display:block}.section-head h2{font-size:36px;margin:0 0 15px}.section-head p{max-width:650px}.offer-grid{grid-template-columns:1fr}.offer{min-height:215px}.offer .num{margin-bottom:20px}.method-layout{grid-template-columns:1fr;gap:30px}.founder-grid{grid-template-columns:1fr;padding:64px 0;gap:25px}.product-card{grid-template-columns:1fr}.product-card .p-name{padding:35px 25px}.product-card .p-text{padding:35px 25px}.contact{padding:70px 0}.contact-inner{grid-template-columns:1fr;gap:24px}footer .footer-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:430px){.wordmark{font-size:15px}.hero h1{font-size:47px}.hero-lower a{width:100%}.cap{min-height:150px}.mini-flow{grid-template-columns:1fr 12px 1fr 12px 1fr;gap:3px}.mini-flow .flow-node{font-size:10px;padding:11px 2px}.benefits span{font-size:11px;padding:9px 6px}.offer{padding:25px}.nav .mark{width:4px}.right-panel{padding:14px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+    /* Utilitarios de producao (sem alterar a diagramacao aprovada) — ver docs/implementacao-homepage-v01.md */
+    .ns-utility{display:grid;gap:22px;padding:30px 0 2px;margin-top:24px;border-top:1px solid #d7ded6}
+    .ns-utility__label{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#66776c;font-weight:800;margin:0 0 8px}
+    .ns-utility p{margin:0;font-size:12px;line-height:1.6;color:#5a7064}
+    .ns-utility-list{list-style:none;display:flex;flex-wrap:wrap;gap:7px 18px;margin:0;padding:0;font-size:12px;line-height:1.5}
+    .ns-utility-list a{color:var(--pine);font-weight:700;text-decoration:none;border-bottom:1px solid #c3d3c7}
+    .ns-utility-list a:hover{border-color:var(--pine)}
+    .ns-whatsapp{position:fixed;right:max(24px,env(safe-area-inset-right,0px));bottom:max(24px,env(safe-area-inset-bottom,0px));z-index:1000;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 17px;border-radius:999px;background:#16483f;color:#fff;font:700 13px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;box-shadow:0 8px 26px rgba(18,59,53,.20)}
+    .ns-whatsapp img{display:block;width:24px;height:24px}
+    .ns-whatsapp:hover{background:#286d5f}
+    .ns-whatsapp:focus-visible{outline:3px solid #ee8c66;outline-offset:4px}
+    @media(max-width:760px){.ns-whatsapp{right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:52px;height:52px;min-height:52px;padding:0}.ns-whatsapp__label{display:none}footer{padding-bottom:84px}}
+  </style>
 </head>
 <body>
-
-<!-- NAV -->
-<nav>
-  <div class="nav-logo">Narrativa<span>.</span>Social</div>
-  <div class="nav-links">
-    <a href="#servicos">Serviços</a>
-    <a href="#blog">Artigos</a>
-    <a href="https://www.tagarelo.com.br" target="_blank" rel="noopener noreferrer">tagarelo</a>
-    <a href="#newsletter" class="btn-nav">Newsletter</a>
-    <a href="index-en.html" style="margin-left: 1rem; padding-left: 1rem; border-left: 1px solid var(--border); color: var(--text-muted);">EN</a>
-  </div>
-</nav>
-
-<!-- HERO -->
-<div class="hero" id="inicio">
-  <p class="hero-eyebrow">Narrativa Social</p>
-  <h1>
-    Analytics e inteligência<br />
-    aplicados à <em>comunicação.</em>
-  </h1>
-  <p class="hero-sub">
-    A Narrativa Social transforma conhecimento de comunicação em serviços de inteligência e produtos de analytics.
-  </p>
-  <p class="hero-sub">
-    Dados, método e tecnologia aplicados a problemas de análise, mensuração e decisão.
-  </p>
-
-  <div class="hero-buttons">
-    <a href="https://www.tagarelo.com.br" target="_blank" rel="noopener noreferrer" class="btn-hero">Conheça o tagarelo</a>
-    <a href="#servicos" class="btn-hero-secondary">Veja o que fazemos</a>
-  </div>
-</div>
-
-<hr class="divider" />
-
-<!-- ORIGEM -->
-<section id="origem">
-  <p class="section-label">De dentro</p>
-  <h2 class="display">De dentro do trabalho de comunicação</h2>
-  <p class="about-text">
-    A Narrativa Social nasceu da experiência com mensuração, social listening, classificação de dados, análise de cenários e inteligência para comunicação.
-  </p>
-  <p class="about-text">
-    Foi nesse trabalho que surgiram os problemas que hoje orientam nossos serviços e produtos: critérios difíceis de manter em escala, processos pouco sistematizados e grandes volumes de informação que exigem trabalho operacional.
-  </p>
-  <p class="about-text">
-    Alguns desses problemas pedem análise. Outros podem virar ferramenta.
-  </p>
-</section>
-
-<hr class="divider" />
-
-<!-- HENRIQUE -->
-<section id="henrique">
-  <p class="section-label">Quem lidera</p>
-  <h2 class="display">Mais de 10 anos entre comunicação, analytics e inteligência</h2>
-  
-  <div class="about-founder">
-    <div class="founder-avatar">
-      <img src="assets/Henrique_Paludetto.jpg" alt="Henrique Paludetto, fundador da Narrativa Social" />
-    </div>
-    <div>
-      <p class="founder-name">Henrique Paludetto</p>
-      <p class="founder-title">Fundador, Narrativa Social</p>
-      <p class="founder-bio">
-        Henrique Paludetto é jornalista, tem MBA em Marketing e capacitação em Data Science. Trabalhou por mais de 10 anos com pesquisa, analytics e inteligência aplicada à comunicação e foi Analytics & Intelligence Manager na Weber Shandwick.
-      </p>
-      <p class="founder-bio">
-        Sua experiência inclui projetos para marcas como Ambev, Itaú, Johnson & Johnson / Kenvue, Heineken, Warner Bros. Discovery, BRF, Saint-Gobain, 99, Bristol Myers Squibb e Dyson.
-      </p>
-      <p class="founder-bio">
-        Na Narrativa Social, trabalha na aplicação de tecnologia e inteligência artificial a problemas de comunicação e analytics e lidera o desenvolvimento do tagarelo.
-      </p>
-      <p style="margin-top: 1.5rem;">
-        <a href="https://www.linkedin.com/in/henriquepaludetto/" target="_blank" style="color: var(--accent); font-weight: 500; text-decoration: underline;">Henrique no LinkedIn →</a>
-      </p>
-    </div>
-  </div>
-</section>
-
-<hr class="divider" />
-
-<!-- SERVIÇOS E PRODUTOS -->
-<section id="sp">
-  <p class="section-label">Frentes</p>
-  <h2 class="display">O conhecimento pode virar análise ou ferramenta</h2>
-  <p class="about-text">A Narrativa Social trabalha em duas frentes.</p>
-
-  <div class="services-products-grid">
-    <div class="services-products-card">
-      <h3>Serviços de inteligência</h3>
-      <p>Projetos desenvolvidos para questões específicas de comunicação, reputação, analytics e decisão.</p>
-    </div>
-    <div class="services-products-card">
-      <h3>Produtos de analytics</h3>
-      <p>Ferramentas para processos recorrentes que podem ganhar escala com tecnologia.</p>
-    </div>
-  </div>
-</section>
-
-<hr class="divider" />
-
-<!-- TAGARELO PRINCIPAL -->
-<section id="tagarelo-principal">
-  <p class="section-label">Produto</p>
-  <h2 class="display">Classificação de texto em escala, com seus critérios.</h2>
-  <p class="about-text">
-    O tagarelo é o primeiro produto da Narrativa Social.
-  </p>
-  <p class="about-text">
-    Você carrega uma base, define o que precisa classificar e estabelece seus critérios. O tagarelo aplica essa lógica ao conjunto e organiza os resultados para revisão e análise.
-  </p>
-  <div class="tagline-quote">
-    A IA aplica critérios em escala. Você define, revisa e interpreta.
-  </div>
-  <div style="margin-top: 2rem;">
-    <a href="https://www.tagarelo.com.br" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: inline-block;">Conheça o tagarelo →</a>
-  </div>
-</section>
-
-<hr class="divider" />
-
-<!-- SERVIÇOS DE INTELIGÊNCIA -->
-<section id="servicos">
-  <p class="section-label">Inteligência</p>
-  <h2 class="display">Inteligência aplicada à comunicação e à decisão</h2>
-
-  <div class="intelligence-services-grid">
-    <div class="intelligence-service-card">
-      <h3>Análise de cenários e narrativas</h3>
-      <p>Leitura de mídia, redes sociais, autoridades e stakeholders para entender como temas ganham atenção, quais atores participam da conversa e que movimentos podem afetar decisões.</p>
-    </div>
-    <div class="intelligence-service-card">
-      <h3>Analytics e mensuração</h3>
-      <p>Estruturação de dados, métodos, classificações e dashboards para tornar a mensuração de comunicação mais consistente e útil para análise.</p>
-    </div>
-    <div class="intelligence-service-card">
-      <h3>Social listening, pesquisa e tendências</h3>
-      <p>Análise de conversas, comportamento e sinais culturais para identificar padrões, mudanças e temas que merecem investigação.</p>
-    </div>
-  </div>
-</section>
-
-<hr class="divider" />
-
-<!-- ONDE APLICAMOS -->
-<section id="contextos">
-  <p class="section-label">Contextos</p>
-  <h2 class="display">Diferentes contextos. Perguntas diferentes.</h2>
-
-  <div class="contexts-grid">
-    <div class="context-card">
-      <h3>Comunicação, RP e marcas</h3>
-      <p>Como medir melhor, interpretar mudanças de percepção e entender narrativas que afetam marcas e reputações?</p>
-    </div>
-    <div class="context-card">
-      <h3>Empresas e setores regulados</h3>
-      <p>Que sinais surgem de autoridades, reguladores, imprensa e stakeholders e podem afetar decisões?</p>
-    </div>
-    <div class="context-card">
-      <h3>Política e causas</h3>
-      <p>Quem ganha atenção, quais narrativas estão crescendo e como diferentes atores influenciam a percepção sobre uma liderança, pauta ou causa?</p>
-    </div>
-  </div>
-</section>
-
-<hr class="divider" />
-
-<!-- MÉTODO APLICADO -->
-<section id="metodo">
-  <p class="section-label">Aplicações</p>
-  <h2 class="display">Alguns dos problemas em que esse trabalho já foi aplicado</h2>
-
-  <div class="contexts-grid">
-    <div class="context-card">
-      <h3>Política e contexto eleitoral</h3>
-      <p>Análise de cenário, narrativas e movimentos emergentes para lideranças e contextos eleitorais.</p>
-    </div>
-    <div class="context-card">
-      <h3>Cultura e consumo</h3>
-      <p>Análise de percepção pública e comportamento cultural.</p>
-    </div>
-    <div class="context-card">
-      <h3>Inteligência institucional</h3>
-      <p>Acompanhamento de ambiente público, regulatório e de stakeholders.</p>
-    </div>
-  </div>
-</section>
-
-<hr class="divider" />
-
-<!-- BLOG + NEWSLETTER -->
-<section id="blog">
-  <p class="section-label">Conteúdo</p>
-  <h2 class="display">
-    Insights sobre comportamento, cultura e dados que ajudam marcas, política e causas a ganhar força.
-  </h2>
-
-  <div class="blog-grid">
-    <a href="estudo-cobertura-flavio-bolsonaro.html" class="article-card">
-      <p class="article-type">Estudo</p>
-      <h3>O que mudou na reputação de Flávio Bolsonaro?</h3>
-      <p>Uma análise de 327 publicações de quatro jornais revela como o sentimento e os assuntos predominantes na cobertura mudaram entre 21 e 28 de outubro de 2026.</p>
-      <div class="article-meta">
-        <span>8 min</span>
-        <span class="read-link">Ler</span>
+<header class="container">
+  <nav class="nav" aria-label="Navegação principal">
+    <a class="wordmark" href="#inicio" aria-label="Narrativa Social, início"><span class="mark"></span><span>NARRATIVA<br>SOCIAL</span></a>
+    <div class="nav-links"><a href="#atuacao">Atuação</a><a href="#metodo">Método</a><a href="#sobre">Quem somos</a><a href="#produto">Tagarelo</a><a class="nav-cta" href="#conversa">Vamos conversar</a></div>
+    <details class="mobile-menu"><summary>Menu</summary><div class="dropdown"><a href="#atuacao">Atuação</a><a href="#metodo">Método</a><a href="#sobre">Quem somos</a><a href="#produto">Tagarelo</a><a href="#conversa">Contato</a></div></details>
+  </nav>
+</header>
+<main>
+  <div id="inicio" class="hero-wrapper"><div class="container">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow">Consultoria especializada em comunicação e dados</p>
+        <h1 id="headline">Analytics para agências de comunicação<span style="color:var(--pine2)">.</span></h1>
+        <p class="hero-subhead">Método, mensuração e inteligência para ampliar a capacidade analítica da sua agência e apoiar as decisões dos seus clientes.</p>
+        <div class="hero-lower"><a class="button primary" href="#conversa">Conversar sobre uma parceria <span aria-hidden="true">↗</span></a><a class="button secondary" href="#atuacao">Conhecer a atuação <span aria-hidden="true">↓</span></a></div>
+        <p class="hero-note">Para agências de relações públicas e comunicação corporativa que precisam estruturar, complementar ou aprofundar projetos analíticos.</p>
       </div>
-    </a>
-    <a href="o-que-a-ia-diz-sobre-sua-marca.html" class="article-card">
-      <p class="article-type">Artigo · 19 ago 2026</p>
-      <h3>O que a IA diz sobre a sua marca?</h3>
-      <p>Como a inteligência artificial está se tornando um meio de comunicação — e o que isso muda para reputação e relações públicas.</p>
-      <div class="article-meta">
-        <span>7 min</span>
-        <span class="read-link">Ler</span>
+      <div class="right-panel">
+        <div class="panel-kicker"><h2>COMO ATUAMOS</h2><span class="rule"></span></div>
+        <div class="cap-grid">
+          <article class="cap"><h3>Planejamento e método</h3><p>Definimos perguntas, indicadores e critérios adequados a cada trabalho.</p></article>
+          <article class="cap"><h3>Inteligência e análise</h3><p>Interpretamos dados de mídia e comunicação com contexto e método.</p></article>
+          <article class="cap"><h3>Mensuração</h3><p>Estruturamos relatórios e indicadores para avaliar resultados.</p></article>
+          <article class="cap"><h3>Parceria técnica</h3><p>Apoiamos sua equipe em projetos, implantação e evolução de processos.</p></article>
+        </div>
+        <p class="visual-label">O caminho entre dados e decisões</p>
+        <div class="mini-flow" role="img" aria-label="Fluxo conceitual: dados, critérios, inteligência">
+          <div class="flow-node">Dados</div><span class="arrow" aria-hidden="true">›</span><div class="flow-node">Critérios</div><span class="arrow" aria-hidden="true">›</span><div class="flow-node">Inteligência</div>
+        </div>
+        <p class="micro-copy">Representação do método — não é um gráfico de resultados.</p>
       </div>
-    </a>
-    <a href="analise-cenario-digital.html" class="article-card is-case">
-      <p class="article-type">Case</p>
-      <h3>Análise de Cenário Digital</h3>
-      <p>Como transformamos dados em estratégias vencedoras através de pesquisas, monitoria de redes e análise de contexto político.</p>
-      <div class="article-meta">
-        <span>10 min</span>
-        <span class="read-link">Ler</span>
-      </div>
-    </a>
-    <a href="terras-raras-municao-politica.html" class="article-card">
-      <p class="article-type">Artigo · 3 dez 2025</p>
-      <h3>Quando terras raras viram munição política e o que isso significa para empresas</h3>
-      <p>Como temas estratégicos podem virar campos de disputa e afetar empresas que precisam navegar debates sensíveis.</p>
-      <div class="article-meta">
-        <span>4 min</span>
-        <span class="read-link">Ler</span>
-      </div>
-    </a>
-    <a href="quando-distribuicao-decide-eleicoes.html" class="article-card">
-      <p class="article-type">Artigo · 18 nov 2025</p>
-      <h3>Quando a distribuição decide eleições (e campanhas de marketing)</h3>
-      <p>Como awareness orgânico pode ser mais poderoso que investimento financeiro. Um estudo sobre distribuição e vantagem competitiva.</p>
-      <div class="article-meta">
-        <span>7 min</span>
-        <span class="read-link">Ler</span>
-      </div>
-    </a>
-  </div>
-
-  <div class="footer-capture" id="newsletter" style="border-top: 1px solid var(--border); margin-top: 3rem; padding-top: 3rem;">
-    <h2>
-      Receba os próximos artigos por e-mail.
-    </h2>
-    <p>Insights sobre comportamento, cultura e dados.</p>
-    <div class="footer-form">
-      <a href="https://uxtmk.share.hsforms.com/279so9LdfTaen-uZ3JtjSGA" target="_blank" rel="noopener">
-        <button class="btn-primary">Quero receber</button>
-      </a>
+    </section>
+    <div class="benefit-bar"><div class="benefit-pitch">Dados, contexto e experiência em comunicação para trazer mais clareza às decisões dos seus clientes.</div><div class="benefits"><span>Mensuração mais consistente</span><span>Leitura de reputação e narrativas</span><span>Apoio especializado para sua agência</span></div></div>
+  </div></div>
+  <section class="services section" id="atuacao"><div class="container">
+    <div class="section-head"><div><p class="eyebrow">Onde podemos ajudar</p><h2>Analytics no formato que o seu projeto precisa.</h2></div><p>Cada agência tem sua operação. O trabalho é definido pelo problema, pelas fontes disponíveis e pelas responsabilidades acordadas.</p></div>
+    <div class="offer-grid">
+      <article class="offer"><span class="num">01 / ESTRUTURAR</span><h3>Implantação e método</h3><p>Desenho de indicadores, critérios de classificação, fluxos de análise, configuração de recursos disponíveis e capacitação da equipe.</p><p class="offer-bottom">Projetos com escopo definido</p></article>
+      <article class="offer"><span class="num">02 / EVOLUIR</span><h3>Consultoria continuada</h3><p>Acompanhamento técnico e metodológico para melhorar mensuração, processos analíticos e leitura dos resultados ao longo do trabalho.</p><p class="offer-bottom">Apoio periódico conforme contratação</p></article>
+      <article class="offer"><span class="num">03 / ANALISAR</span><h3>Projetos de inteligência</h3><p>Estudos de mídia, social listening, avaliação de resultados, análise de narrativas e inteligência reputacional para demandas específicas.</p><p class="offer-bottom">Análises e relatórios sob medida</p></article>
     </div>
-    <p class="footer-meta-center">Sem frequência forçada · Zero spam · Cancele quando quiser</p>
-  </div>
-</section>
-
-<!-- FOOTER -->
+  </div></section>
+  <section class="section" id="metodo"><div class="container method-layout">
+    <div><p class="eyebrow">Nosso método</p><h2>Uma análise só é útil quando responde a uma pergunta.</h2><p class="method-intro">O trabalho começa na decisão que sua agência precisa apoiar. A partir daí, definimos o que medir, como organizar os dados e o que merece interpretação.</p></div>
+    <div class="steps"><div class="step"><span class="snum">01</span><div><h3>Entender o objetivo</h3><p>Que decisão o cliente precisa tomar? Que pergunta a análise deve ajudar a responder?</p></div></div><div class="step"><span class="snum">02</span><div><h3>Definir critérios e indicadores</h3><p>Escolhemos medidas e categorias que façam sentido para o problema e possam ser explicadas.</p></div></div><div class="step"><span class="snum">03</span><div><h3>Organizar e analisar os dados</h3><p>Trabalhamos com as fontes disponíveis, registrando limitações e revisando o método quando necessário.</p></div></div><div class="step"><span class="snum">04</span><div><h3>Transformar resultados em leitura</h3><p>Apresentamos achados, contexto e implicações úteis para a equipe e para seu cliente.</p></div></div></div>
+  </div></section>
+  <section class="founder" id="sobre"><div class="container founder-grid">
+    <div><p class="eyebrow" style="color:#9bd7c1">Quem está por trás</p><h2>Conhecemos analytics pelo trabalho real de comunicação.</h2><p>A Narrativa Social nasce de mais de dez anos de experiência de Henrique Paludetto em pesquisa, mensuração e inteligência para comunicação, incluindo sua atuação como Analytics &amp; Intelligence Manager na Weber Shandwick.</p><p class="small">O método é construído a partir de problemas concretos de agência: critérios, dados, análise, revisão e apresentação de resultados.</p></div>
+    <aside class="founder-card"><div class="initial" aria-hidden="true">HP</div><h3>Henrique Paludetto</h3><p>Fundador da Narrativa Social<br>Jornalista · MBA em Marketing<br>Experiência em analytics e inteligência para comunicação</p><a href="https://www.linkedin.com/in/henriquepaludetto/" target="_blank" rel="noopener noreferrer">Conhecer a trajetória no LinkedIn ↗</a></aside>
+  </div></section>
+  <section class="section product-section" id="produto"><div class="container"><div class="product-card">
+    <div class="p-name"><span>Tecnologia como apoio ao método</span><h2>Tagarelo.</h2><p>Produto desenvolvido pela Narrativa Social para apoiar processos de classificação, revisão e análise de textos.</p></div>
+    <div class="p-text"><h3>Critérios definidos por profissionais. Aplicação em escala com IA.</h3><p>O Tagarelo permite trabalhar bases textuais com regras e critérios definidos pelo usuário, organizar classificações e revisar os resultados. Quando pertinente, pode apoiar as análises realizadas pela consultoria.</p><a class="text-link" href="https://www.tagarelo.com.br/" target="_blank" rel="noopener noreferrer">Conhecer o Tagarelo ↗</a></div>
+  </div></div></section>
+  <section class="contact" id="conversa"><div class="container contact-inner">
+    <div><p class="eyebrow">Vamos conversar</p><h2>Sua agência precisa de mais capacidade analítica?</h2><p>Conte qual é o desafio: estruturar indicadores, melhorar a mensuração ou desenvolver uma análise. Podemos avaliar se existe uma forma de trabalhar juntos.</p></div>
+    <div class="mail-panel"><p class="label">Contato direto com o fundador</p><a href="mailto:henrique@narrativasocial.com?subject=Parceria%20de%20analytics%20para%20ag%C3%AAncia">henrique@narrativasocial.com ↗</a><p>Sem formulário ou cadastro: a mensagem abre no seu aplicativo de e-mail.</p></div>
+  </div></section>
+</main>
 <footer>
-  <div class="footer-logo">Narrativa<span>.</span>Social</div>
-  <div class="footer-links">
-    <a href="https://www.linkedin.com/in/henriquepaludetto/" target="_blank">LinkedIn</a>
-    <a href="https://tagarelo.com.br" target="_blank">tagarelo.com.br</a>
-    <a href="privacidade.html">Política de privacidade</a>
+  <div class="container">
+    <div class="ns-utility">
+      <div id="newsletter">
+        <p class="ns-utility__label">Newsletter</p>
+        <p>Receba os próximos artigos por e-mail. <a href="https://uxtmk.share.hsforms.com/279so9LdfTaen-uZ3JtjSGA" target="_blank" rel="noopener noreferrer">Quero receber ↗</a></p>
+      </div>
+      <nav aria-label="Artigos publicados">
+        <p class="ns-utility__label">Artigos</p>
+        <ul class="ns-utility-list">
+          <li><a href="estudo-cobertura-flavio-bolsonaro.html">O que mudou na reputação de Flávio Bolsonaro?</a></li>
+          <li><a href="o-que-a-ia-diz-sobre-sua-marca.html">O que a IA diz sobre a sua marca?</a></li>
+          <li><a href="analise-cenario-digital.html">Análise de Cenário Digital</a></li>
+          <li><a href="terras-raras-municao-politica.html">Quando terras raras viram munição política</a></li>
+          <li><a href="quando-distribuicao-decide-eleicoes.html">Quando a distribuição decide eleições</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Páginas do site">
+        <p class="ns-utility__label">Navegação</p>
+        <ul class="ns-utility-list">
+          <li><a href="index-en.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="privacidade.html">Política de privacidade</a></li>
+        </ul>
+      </nav>
+    </div>
   </div>
-  <span class="footer-copy">© 2026</span>
+  <div class="container footer-inner"><span>© 2026 Narrativa Social</span><span><a href="https://www.linkedin.com/in/henriquepaludetto/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></div>
 </footer>
-
-<!-- JSON-LD STRUCTURED DATA -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -1020,7 +176,8 @@
       "@id": "https://narrativasocial.com/#organization",
       "name": "Narrativa Social",
       "url": "https://narrativasocial.com/",
-      "description": "Transformamos conhecimento de comunicação em serviços de inteligência e produtos de analytics.",
+      "description": "Consultoria de analytics e inteligência para agências de comunicação. Método, mensuração e análise de reputação com conhecimento da operação de relações públicas.",
+      "email": "henrique@narrativasocial.com",
       "founder": {
         "@id": "https://narrativasocial.com/#henrique-paludetto"
       }
@@ -1061,6 +218,24 @@
   ]
 }
 </script>
-
+<a class="ns-whatsapp" href="https://wa.me/5511985053446" target="_blank" rel="noopener noreferrer" aria-label="Tire suas dúvidas pelo WhatsApp" title="Tire suas dúvidas pelo WhatsApp" data-contact-channel="whatsapp" data-contact-placement="floating">
+  <img src="assets/icons/whatsapp.svg" alt="" width="24" height="24" aria-hidden="true">
+  <span class="ns-whatsapp__label">Tire suas dúvidas</span>
+</a>
+<script>
+  (function () {
+    var menu = document.querySelector('.mobile-menu');
+    if (!menu) return;
+    menu.querySelector('.dropdown').addEventListener('click', function (event) {
+      if (event.target.closest('a')) menu.open = false;
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  })();
+</script>
 </body>
 </html>
