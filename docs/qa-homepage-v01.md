@@ -90,6 +90,10 @@ A altura total difere (+214 px desktop, +372 px mobile) **exclusivamente** pelo 
 
 22 links únicos no inventário completo ([links.json](./evidencias/links.json)).
 
+**Teste de regressão das rotas preservadas** (executado após todos os ajustes): todas as 15 rotas respondem **HTTP 200** — `index.html`, `index-en.html`, os 10 artigos PT/EN, `privacidade.html`, `robots.txt` e `sitemap.xml`.
+
+**Regressão do âncora `#newsletter`**: partindo de `analise-cenario-digital.html`, o clique em "Receber newsletter" leva a `index.html#newsletter` e o bloco fica **visível na viewport** (y=770 em 1440×970). Nenhuma página preservada carrega mark-up da nova home (`.ns-utility`, `.ns-whatsapp`, `.right-panel`) — zero colisão de CSS.
+
 | Grupo | Resultado |
 |---|---|
 | Âncoras internas | 9/9 resolvem no DOM |
