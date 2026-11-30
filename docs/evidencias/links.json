@@ -1,0 +1,156 @@
+[
+  {
+    "href": "#inicio",
+    "target": null,
+    "rel": null,
+    "text": "NARRATIVASOCIAL",
+    "status": "ancora-existe"
+  },
+  {
+    "href": "#atuacao",
+    "target": null,
+    "rel": null,
+    "text": "Atuação",
+    "status": "ancora-existe"
+  },
+  {
+    "href": "#metodo",
+    "target": null,
+    "rel": null,
+    "text": "Método",
+    "status": "ancora-existe"
+  },
+  {
+    "href": "#sobre",
+    "target": null,
+    "rel": null,
+    "text": "Quem somos",
+    "status": "ancora-existe"
+  },
+  {
+    "href": "#produto",
+    "target": null,
+    "rel": null,
+    "text": "Tagarelo",
+    "status": "ancora-existe"
+  },
+  {
+    "href": "#conversa",
+    "target": null,
+    "rel": null,
+    "text": "Vamos conversar",
+    "status": "ancora-existe"
+  },
+  {
+    "href": "#conversa",
+    "target": null,
+    "rel": null,
+    "text": "Contato",
+    "status": "ancora-existe"
+  },
+  {
+    "href": "#conversa",
+    "target": null,
+    "rel": null,
+    "text": "Conversar sobre uma parceria ↗",
+    "status": "ancora-existe"
+  },
+  {
+    "href": "#atuacao",
+    "target": null,
+    "rel": null,
+    "text": "Conhecer a atuação ↓",
+    "status": "ancora-existe"
+  },
+  {
+    "href": "https://www.linkedin.com/in/henriquepaludetto/",
+    "target": "_blank",
+    "rel": "noopener noreferrer",
+    "text": "Conhecer a trajetória no LinkedIn ↗",
+    "status": "http 999"
+  },
+  {
+    "href": "https://www.tagarelo.com.br/",
+    "target": "_blank",
+    "rel": "noopener noreferrer",
+    "text": "Conhecer o Tagarelo ↗",
+    "status": "http 404"
+  },
+  {
+    "href": "mailto:henrique@narrativasocial.com?subject=Parceria%20de%20analytics%20para%20ag%C3%AAncia",
+    "target": null,
+    "rel": null,
+    "text": "henrique@narrativasocial.com ↗",
+    "status": "protocolo-externo"
+  },
+  {
+    "href": "https://uxtmk.share.hsforms.com/279so9LdfTaen-uZ3JtjSGA",
+    "target": "_blank",
+    "rel": "noopener noreferrer",
+    "text": "Quero receber ↗",
+    "status": "http 200"
+  },
+  {
+    "href": "estudo-cobertura-flavio-bolsonaro.html",
+    "target": null,
+    "rel": null,
+    "text": "O que mudou na reputação de Flávio Bolsonaro?",
+    "status": "interno 200"
+  },
+  {
+    "href": "o-que-a-ia-diz-sobre-sua-marca.html",
+    "target": null,
+    "rel": null,
+    "text": "O que a IA diz sobre a sua marca?",
+    "status": "interno 200"
+  },
+  {
+    "href": "analise-cenario-digital.html",
+    "target": null,
+    "rel": null,
+    "text": "Análise de Cenário Digital",
+    "status": "interno 200"
+  },
+  {
+    "href": "terras-raras-municao-politica.html",
+    "target": null,
+    "rel": null,
+    "text": "Quando terras raras viram munição política",
+    "status": "interno 200"
+  },
+  {
+    "href": "quando-distribuicao-decide-eleicoes.html",
+    "target": null,
+    "rel": null,
+    "text": "Quando a distribuição decide eleições",
+    "status": "interno 200"
+  },
+  {
+    "href": "index-en.html",
+    "target": null,
+    "rel": null,
+    "text": "English",
+    "status": "interno 200"
+  },
+  {
+    "href": "privacidade.html",
+    "target": null,
+    "rel": null,
+    "text": "Política de privacidade",
+    "status": "interno 200"
+  },
+  {
+    "href": "https://www.linkedin.com/in/henriquepaludetto/",
+    "target": "_blank",
+    "rel": "noopener noreferrer",
+    "text": "LinkedIn ↗",
+    "status": "http 999"
+  },
+  {
+    "href": "https://wa.me/5511985053446",
+    "target": "_blank",
+    "rel": "noopener noreferrer",
+    "text": "Tire suas dúvidas",
+    "status": "http 200"
+  }
+]
