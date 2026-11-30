@@ -1,0 +1,9 @@
+# Pacote de referencias do prototipo: NUNCA versionar (GitHub Pages publicaria)
+references/
+
+# Tooling local de QA (nao pertence ao site)
+node_modules/
+qa-artifacts/
+playwright-report/
+test-results/
+*.log
