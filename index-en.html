@@ -9,16 +9,16 @@
 <link rel="alternate" hreflang="pt-BR" href="https://narrativasocial.com/" />
 <link rel="alternate" hreflang="en" href="https://narrativasocial.com/index-en.html" />
 <link rel="alternate" hreflang="x-default" href="https://narrativasocial.com/" />
-<title>Narrativa Social — Analytics and Intelligence for Communication</title>
-<meta name="description" content="We transform communication knowledge into intelligence services and analytics products. Data, method, and technology applied to analysis, measurement, and decision-making." />
+<title>Narrativa Social — Analytics for communications agencies</title>
+<meta name="description" content="Specialized analytics and intelligence consulting for communications agencies. Method, measurement, and reputation analysis informed by public relations operations." />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Narrativa Social — Analytics and Intelligence for Communication" />
-<meta property="og:description" content="We transform communication knowledge into intelligence services and analytics products. Data, method, and technology applied to analysis, measurement, and decision-making." />
+<meta property="og:title" content="Narrativa Social — Analytics for communications agencies" />
+<meta property="og:description" content="Specialized analytics and intelligence consulting for communications agencies. Method, measurement, and reputation analysis informed by public relations operations." />
 <meta property="og:url" content="https://narrativasocial.com/index-en.html" />
 <meta property="og:site_name" content="Narrativa Social" />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Narrativa Social — Analytics and Intelligence for Communication" />
-<meta name="twitter:description" content="We transform communication knowledge into intelligence services and analytics products." />
+<meta name="twitter:title" content="Narrativa Social — Analytics for communications agencies" />
+<meta name="twitter:description" content="Specialized analytics and intelligence consulting for communications agencies. Method, measurement, and reputation analysis informed by public relations operations." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -131,7 +131,7 @@
   </div></div></section>
   <section class="contact" id="contact"><div class="container contact-inner">
     <div><p class="eyebrow">Let's talk</p><h2>Does your agency need greater analytical capacity?</h2><p>Tell us about the challenge: structuring indicators, improving measurement, or developing an analysis. We can explore whether there is a way to work together.</p></div>
-    <div class="mail-panel"><p class="label">Direct contact with the founder</p><a href="mailto:henrique@narrativasocial.com?subject=Analytics%20partnership%20for%20a%20communications%20agency">henrique@narrativasocial.com ↗</a><p>No form or sign-up: this opens a message in your email app.</p></div>
+    <div class="mail-panel"><p class="label">Direct contact with the founder</p><a href="mailto:henrique@narrativasocial.com?subject=Analytics%20partnership%20for%20a%20communications%20agency" data-contact-channel="email" data-contact-placement="mail-panel">henrique@narrativasocial.com ↗</a><p>No form or sign-up: this opens a message in your email app.</p></div>
   </div></section>
 </main>
 <footer>
@@ -172,7 +172,10 @@
       "@id": "https://narrativasocial.com/#organization",
       "name": "Narrativa Social",
       "url": "https://narrativasocial.com/",
-      "description": "We transform communication knowledge into intelligence services and analytics products.",
+      "description": "Specialized analytics and intelligence consulting for communications agencies. Method, measurement, and reputation analysis informed by public relations operations.",
+      "sameAs": [
+        "https://narrativasocial.substack.com/"
+      ],
       "founder": {
         "@id": "https://narrativasocial.com/#henrique-paludetto"
       }
@@ -231,6 +234,17 @@
       }
     });
   })();
+</script>
+<script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('a[data-contact-channel]');
+    if (!link || typeof window.gtag !== 'function') return;
+    window.gtag('event', 'contact', {
+      method: link.dataset.contactChannel,
+      placement: link.dataset.contactPlacement || 'unspecified',
+      language: document.documentElement.lang
+    });
+  });
 </script>
 </body>
 </html>

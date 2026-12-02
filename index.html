@@ -21,6 +21,13 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Narrativa Social — Analytics para agências de comunicação">
   <meta name="twitter:description" content="Consultoria de analytics e inteligência para agências de comunicação. Método, mensuração e análise de reputação.">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-H2D0FBN1YD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-H2D0FBN1YD');
+  </script>
   <style>
     :root{--pine:#16483f;--deep:#123b35;--pine2:#286d5f;--jade:#34a68c;--coral:#ee8c66;--ink:#17221f;--muted:#4d625a;--paper:#f9f7f3;--warm:#f1f0eb;--line:#cfd9d3;--white:#ffffff;--radius:18px;--shadow:0 18px 65px rgba(22,72,63,.08)}
     *{box-sizing:border-box} html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
@@ -191,7 +198,7 @@
   </div></div></section>
   <section class="contact" id="conversa"><div class="container contact-inner">
     <div><p class="eyebrow">Vamos conversar</p><h2>Sua agência precisa de mais capacidade analítica?</h2><p>Conte qual é o desafio: estruturar indicadores, melhorar a mensuração ou desenvolver uma análise. Podemos avaliar se existe uma forma de trabalhar juntos.</p></div>
-    <div class="mail-panel"><p class="label">Contato direto com o fundador</p><a href="mailto:henrique@narrativasocial.com?subject=Parceria%20de%20analytics%20para%20ag%C3%AAncia">henrique@narrativasocial.com ↗</a><p>Sem formulário ou cadastro: a mensagem abre no seu aplicativo de e-mail.</p></div>
+    <div class="mail-panel"><p class="label">Contato direto com o fundador</p><a href="mailto:henrique@narrativasocial.com?subject=Parceria%20de%20analytics%20para%20ag%C3%AAncia" data-contact-channel="email" data-contact-placement="mail-panel">henrique@narrativasocial.com ↗</a><p>Sem formulário ou cadastro: a mensagem abre no seu aplicativo de e-mail.</p></div>
   </div></section>
 </main>
 <footer>
@@ -232,6 +239,9 @@
       "name": "Narrativa Social",
       "url": "https://narrativasocial.com/",
       "description": "Consultoria de analytics e inteligência para agências de comunicação. Método, mensuração e análise de reputação com conhecimento da operação de relações públicas.",
+      "sameAs": [
+        "https://narrativasocial.substack.com/"
+      ],
       "email": "henrique@narrativasocial.com",
       "founder": {
         "@id": "https://narrativasocial.com/#henrique-paludetto"
@@ -291,6 +301,17 @@
       }
     });
   })();
+</script>
+<script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('a[data-contact-channel]');
+    if (!link || typeof window.gtag !== 'function') return;
+    window.gtag('event', 'contact', {
+      method: link.dataset.contactChannel,
+      placement: link.dataset.contactPlacement || 'unspecified',
+      language: document.documentElement.lang
+    });
+  });
 </script>
 </body>
 </html>
